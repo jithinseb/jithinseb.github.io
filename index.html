@@ -483,16 +483,16 @@ section.bn{padding-top:66px!important}
 .gut{display:none}
 @media(min-width:1200px){
 .gut{display:block;position:absolute;left:0;right:0;top:0;height:0;pointer-events:none;z-index:1;color:#1a2340}
-.gut .rail{position:absolute;top:0;bottom:0;width:calc((100vw - 940px)/2 - 42px);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:8px 0}
-.gut .ral{left:0}.gut .rar{right:0}
-.gut svg{width:clamp(86px,8vw,128px);height:auto;overflow:visible;opacity:.66;flex:0 0 auto}
-.gut .a1{rotate:-5deg}.gut .a2{rotate:4deg}.gut .a3{rotate:-3deg}.gut .a4{rotate:6deg}.gut .a5{rotate:-6deg;margin-right:14px}
-.gut .a6{rotate:4deg}.gut .a7{rotate:-4deg;margin-left:10px}.gut .a8{rotate:5deg}.gut .a9{rotate:-5deg;margin-right:12px}.gut .a10{rotate:3deg}
+.gut .rail{position:absolute;top:0;bottom:0;width:calc((100vw - 940px)/2 - 6px);display:flex;flex-direction:column;justify-content:space-between;padding:8px 0}
+.gut .ral{left:0;align-items:flex-start;padding-left:6px}.gut .rar{right:0;align-items:flex-end;padding-right:6px}
+.gut svg{width:clamp(54px,5vw,82px);height:auto;overflow:visible;opacity:.66;flex:0 0 auto}
+.gut .a1{rotate:-5deg}.gut .a2{rotate:4deg}.gut .a3{rotate:-3deg}.gut .a4{rotate:6deg}.gut .a5{rotate:-6deg}
+.gut .a6{rotate:4deg}.gut .a7{rotate:-4deg}.gut .a8{rotate:5deg}.gut .a9{rotate:-5deg}.gut .a10{rotate:3deg}
 }
 @media(min-width:1200px) and (max-width:1379px){
-.gut .rail{width:calc((100vw - 1040px)/2 - 8px)}
-.gut svg{width:clamp(64px,6vw,96px)}
+.gut .rail{width:calc((100vw - 1040px)/2 - 4px)}
+.gut svg{width:clamp(44px,4.4vw,66px)}
 }
 #tip.cp{background:#1a56f0;color:#fff;border-radius:2px;padding:6px 11px;font:600 13px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.02em;box-shadow:0 12px 26px -12px #1a56f0aa;gap:0}
 #tip.cp:before{display:none}
-</style><script>(()=>{const g=document.getElementById('gut');if(!g)return;const a=document.querySelector('#projects h2'),b=document.querySelector('section.bn h2');if(!a||!b)return;const put=()=>{const t=scrollY+a.getBoundingClientRect().bottom+28;const e=scrollY+b.getBoundingClientRect().bottom;if(!a.offsetHeight)return;g.style.top=t+'px';g.style.height=Math.max(0,e-t)+'px'};addEventListener('resize',put);addEventListener('load',put);addEventListener('hashchange',()=>setTimeout(put,60));[0,300,800,1600].forEach(d=>setTimeout(put,d));if(document.fonts&&document.fonts.ready)document.fonts.ready.then(put)})()</script>
+</style><script>(()=>{const g=document.getElementById('gut');if(!g)return;const a=[...document.querySelectorAll('#projects h3')].find(h=>h.textContent.trim().toLowerCase()==='mini project'),b=document.querySelector('#about .am-logos');if(!a||!b)return;const put=()=>{const t=scrollY+a.getBoundingClientRect().bottom+28;const e=scrollY+b.getBoundingClientRect().bottom;if(!a.offsetHeight)return;g.style.top=t+'px';g.style.height=Math.max(0,e-t)+'px'};addEventListener('resize',put);addEventListener('load',put);addEventListener('hashchange',()=>setTimeout(put,60));[0,300,800,1600].forEach(d=>setTimeout(put,d));if(document.fonts&&document.fonts.ready)document.fonts.ready.then(put)})()</script>
